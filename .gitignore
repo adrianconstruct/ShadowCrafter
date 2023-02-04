@@ -1,0 +1,15 @@
+# personal notes
+.idea/
+.env
+
+# python caches
+*.py[cod]
+__pycache__/
+
+# macOS cruft
+.DS_Store
+
+# build leftovers
+dist/
+build/
+*.egg-info/
